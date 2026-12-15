@@ -1,0 +1,18 @@
+lamp:lamba|light:ışık|switch:anahtar
+book:kitap|page:sayfa|cover:kapak
+plant:bitki|leaf:yaprak|soil:toprak
+clock:saat|minute:dakika|time:zaman
+mug:kupa|handle:kulp|tea:çay
+pencil:kurşun kalem|eraser:silgi
+apple:elma|seed:çekirdek|fruit:meyve
+bread:ekmek|slice:dilim|crust:kabuk
+bottle:şişe|water:su|glass:cam
+pan:tava|egg:yumurta|heat:ısı
+bowl:kâse|soup:çorba|salt:tuz
+carrot:havuç|vegetable:sebze
+tent:çadır|camp:kamp|shelter:barınak
+tree:ağaç|forest:orman|branch:dal
+mountain:dağ|snow:kar|peak:zirve
+boat:tekne|sail:yelken|wind:rüzgâr
+fire:ateş|flame:alev
+star:yıldız|sky:gökyüzü

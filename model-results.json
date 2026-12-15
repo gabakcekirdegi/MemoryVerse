@@ -1,0 +1,402 @@
+[
+  {
+    "word": "lamp",
+    "anchor": "lamp",
+    "output": "Lambas are lamps that glow with a soft, warm light.",
+    "elapsed": 0.413,
+    "mentions": true,
+    "length": 10
+  },
+  {
+    "word": "light",
+    "anchor": "lamp",
+    "output": "Light (ışık) is the source of a lamp, illuminating the room.",
+    "elapsed": 0.331,
+    "mentions": true,
+    "length": 11
+  },
+  {
+    "word": "switch",
+    "anchor": "lamp",
+    "output": "A switch is like a lamp, both controlling light and power.",
+    "elapsed": 0.283,
+    "mentions": true,
+    "length": 11
+  },
+  {
+    "word": "book",
+    "anchor": "book",
+    "output": "\"Open your book (kitap) to explore the world of books and learn about reading, writing, and literature.\"",
+    "elapsed": 0.458,
+    "mentions": true,
+    "length": 17
+  },
+  {
+    "word": "page",
+    "anchor": "book",
+    "output": "\"Start your journey with a book, then explore pages to learn.\"",
+    "elapsed": 0.305,
+    "mentions": true,
+    "length": 11
+  },
+  {
+    "word": "cover",
+    "anchor": "book",
+    "output": "Cover (kapak) represents the first page of a book, symbolizing the beginning of a new chapter or story.",
+    "elapsed": 0.468,
+    "mentions": true,
+    "length": 18
+  },
+  {
+    "word": "plant",
+    "anchor": "plant",
+    "output": "Bitki, the plant, is a symbol of growth and vitality, representing life and renewal.",
+    "elapsed": 0.509,
+    "mentions": true,
+    "length": 14
+  },
+  {
+    "word": "leaf",
+    "anchor": "plant",
+    "output": "A leaf is like a plant's green hand, gently grasping the soil to grow and thrive.",
+    "elapsed": 0.409,
+    "mentions": true,
+    "length": 16
+  },
+  {
+    "word": "soil",
+    "anchor": "plant",
+    "output": "Soil (toprak) is the foundation of a plant, providing essential nutrients and structure for growth.",
+    "elapsed": 0.423,
+    "mentions": true,
+    "length": 15
+  },
+  {
+    "word": "clock",
+    "anchor": "clock",
+    "output": "Clock (saat) is a time measurement, symbolizing the passing of time.",
+    "elapsed": 0.424,
+    "mentions": true,
+    "length": 11
+  },
+  {
+    "word": "minute",
+    "anchor": "clock",
+    "output": "A dakika is the smallest unit of time, equivalent to one minute.",
+    "elapsed": 0.301,
+    "mentions": false,
+    "length": 12
+  },
+  {
+    "word": "time",
+    "anchor": "clock",
+    "output": "A clock tells time, and time is connected to a visual memory cue of a clock.",
+    "elapsed": 0.348,
+    "mentions": true,
+    "length": 16
+  },
+  {
+    "word": "mug",
+    "anchor": "mug",
+    "output": "Mug (kupa) is a traditional Chinese drinking vessel, symbolizing hospitality and warmth.",
+    "elapsed": 0.412,
+    "mentions": true,
+    "length": 12
+  },
+  {
+    "word": "handle",
+    "anchor": "mug",
+    "output": "Kulp is like a cozy mug, warm and inviting, perfect for holding your favorite drink.",
+    "elapsed": 0.37,
+    "mentions": false,
+    "length": 15
+  },
+  {
+    "word": "tea",
+    "anchor": "mug",
+    "output": "A cup of tea with a mug, a symbol of comfort and tranquility.",
+    "elapsed": 0.344,
+    "mentions": true,
+    "length": 13
+  },
+  {
+    "word": "pencil",
+    "anchor": "pencil",
+    "output": "A pencil (kurşun kalem) is like a crayon (kurşun kalem) - it's a tool for drawing, but also a tool for writing.",
+    "elapsed": 0.641,
+    "mentions": true,
+    "length": 22
+  },
+  {
+    "word": "eraser",
+    "anchor": "pencil",
+    "output": "An eraser (silgi) is like a pencil, but it's used to erase marks, just like a pencil is used to write.",
+    "elapsed": 0.547,
+    "mentions": true,
+    "length": 21
+  },
+  {
+    "word": "apple",
+    "anchor": "apple",
+    "output": "\"Elma, the apple's elven name, connects to the apple, a familiar fruit.\"",
+    "elapsed": 0.375,
+    "mentions": true,
+    "length": 12
+  },
+  {
+    "word": "seed",
+    "anchor": "apple",
+    "output": "\"An apple, with its sweet seed, symbolizes growth and new beginnings.\"",
+    "elapsed": 0.429,
+    "mentions": true,
+    "length": 11
+  },
+  {
+    "word": "fruit",
+    "anchor": "apple",
+    "output": "A melon is a fruit, and an apple is a type of melon.",
+    "elapsed": 0.372,
+    "mentions": true,
+    "length": 13
+  },
+  {
+    "word": "bread",
+    "anchor": "bread",
+    "output": "Bread (ekmek) with a bread, a loaf of bread, a piece of bread, a slice of bread, a bite of bread, a bite of bread, a bite of bread.",
+    "elapsed": 0.65,
+    "mentions": true,
+    "length": 29
+  },
+  {
+    "word": "slice",
+    "anchor": "bread",
+    "output": "Slice (dilim) of bread represents a new beginning or a new chapter in life.",
+    "elapsed": 0.464,
+    "mentions": true,
+    "length": 14
+  },
+  {
+    "word": "crust",
+    "anchor": "bread",
+    "output": "Crust (kabuk) is the soft, flaky layer on bread, resembling a soft, fluffy blanket.",
+    "elapsed": 0.434,
+    "mentions": true,
+    "length": 14
+  },
+  {
+    "word": "bottle",
+    "anchor": "bottle",
+    "output": "A bottle (şişe) holds a bottle, showing the connection between the two.",
+    "elapsed": 0.342,
+    "mentions": true,
+    "length": 12
+  },
+  {
+    "word": "water",
+    "anchor": "bottle",
+    "output": "A bottle of water, a gentle touch, and a cool breeze.",
+    "elapsed": 0.295,
+    "mentions": true,
+    "length": 11
+  },
+  {
+    "word": "glass",
+    "anchor": "bottle",
+    "output": "A glass bottle, with a clear, smooth surface, reflects the light, creating a vivid image of a glass with a bottle.",
+    "elapsed": 0.581,
+    "mentions": true,
+    "length": 21
+  },
+  {
+    "word": "pan",
+    "anchor": "pan",
+    "output": "Pan (tava) connects the two, forming a complete pan.",
+    "elapsed": 0.371,
+    "mentions": true,
+    "length": 9
+  },
+  {
+    "word": "egg",
+    "anchor": "pan",
+    "output": "Egg (yumurta) on a pan, warm and ready to cook.",
+    "elapsed": 0.33,
+    "mentions": true,
+    "length": 10
+  },
+  {
+    "word": "heat",
+    "anchor": "pan",
+    "output": "Heat (ısı) is like a warm, liquid substance that can be poured into a pan to cook food.",
+    "elapsed": 0.497,
+    "mentions": true,
+    "length": 18
+  },
+  {
+    "word": "bowl",
+    "anchor": "bowl",
+    "output": "A bowl (kâse) is a container for food, often used to hold and serve food.",
+    "elapsed": 0.495,
+    "mentions": true,
+    "length": 15
+  },
+  {
+    "word": "soup",
+    "anchor": "bowl",
+    "output": "A bowl filled with soup, a classic combination for learning.",
+    "elapsed": 0.437,
+    "mentions": true,
+    "length": 10
+  },
+  {
+    "word": "salt",
+    "anchor": "bowl",
+    "output": "Salt (tuz) is often associated with a bowl, symbolizing purity and balance.",
+    "elapsed": 0.414,
+    "mentions": true,
+    "length": 12
+  },
+  {
+    "word": "carrot",
+    "anchor": "carrot",
+    "output": "A carrot (havuç) is a sweet, crunchy vegetable with a bright orange color, often used in recipes for its sweet taste and crunchy texture.",
+    "elapsed": 0.596,
+    "mentions": true,
+    "length": 24
+  },
+  {
+    "word": "vegetable",
+    "anchor": "carrot",
+    "output": "Sebze, the vegetable, is like a carrot, full of sweet, crunchy goodness.",
+    "elapsed": 0.727,
+    "mentions": true,
+    "length": 12
+  },
+  {
+    "word": "tent",
+    "anchor": "tent",
+    "output": "A tent (çadır) is a portable, open-air shelter used for sleeping, cooking, and storing food.",
+    "elapsed": 1.935,
+    "mentions": true,
+    "length": 15
+  },
+  {
+    "word": "camp",
+    "anchor": "tent",
+    "output": "A kamp is like a tent, where you can sleep and rest, but also build your shelter.",
+    "elapsed": 1.565,
+    "mentions": false,
+    "length": 17
+  },
+  {
+    "word": "shelter",
+    "anchor": "tent",
+    "output": "A shelter (barınak) is like a cozy tent, providing shelter and protection from the elements.",
+    "elapsed": 1.453,
+    "mentions": true,
+    "length": 15
+  },
+  {
+    "word": "tree",
+    "anchor": "tree",
+    "output": "Ağaç, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz, bir araz",
+    "elapsed": 2.608,
+    "mentions": false,
+    "length": 27
+  },
+  {
+    "word": "forest",
+    "anchor": "tree",
+    "output": "Forest (orman) is a forest, and a tree is a tree.",
+    "elapsed": 7.368,
+    "mentions": true,
+    "length": 11
+  },
+  {
+    "word": "branch",
+    "anchor": "tree",
+    "output": "Branch (dal) connects to a tree, forming a network of life and growth.",
+    "elapsed": 2.649,
+    "mentions": true,
+    "length": 13
+  },
+  {
+    "word": "mountain",
+    "anchor": "mountain",
+    "output": "A mountain (dağ) is a peak (ba) with a steep (ba) incline (ba) and a height (ba) of 1, 2, 3, or more.",
+    "elapsed": 8.557,
+    "mentions": true,
+    "length": 23
+  },
+  {
+    "word": "snow",
+    "anchor": "mountain",
+    "output": "Snow (kar) on a mountain forms a serene, picturesque scene.",
+    "elapsed": 8.98,
+    "mentions": true,
+    "length": 10
+  },
+  {
+    "word": "peak",
+    "anchor": "mountain",
+    "output": "A peak (zirve) represents the highest point of a mountain, symbolizing elevation and peak height.",
+    "elapsed": 7.806,
+    "mentions": true,
+    "length": 15
+  },
+  {
+    "word": "boat",
+    "anchor": "boat",
+    "output": "A boat (tekne) is a vessel used for transportation, often with a crew and a crew member on board.",
+    "elapsed": 0.564,
+    "mentions": true,
+    "length": 19
+  },
+  {
+    "word": "sail",
+    "anchor": "boat",
+    "output": "Sail (yelken) and boat are connected by their shared characteristic of being used for transportation and navigation.",
+    "elapsed": 0.469,
+    "mentions": true,
+    "length": 17
+  },
+  {
+    "word": "wind",
+    "anchor": "boat",
+    "output": "Wind (rüzgâr) blowing gently, a boat gently swaying, creating a serene scene.",
+    "elapsed": 0.403,
+    "mentions": true,
+    "length": 12
+  },
+  {
+    "word": "fire",
+    "anchor": "fire",
+    "output": "Fire (ateş) is a fiery, burning, and destructive force.",
+    "elapsed": 0.285,
+    "mentions": true,
+    "length": 9
+  },
+  {
+    "word": "flame",
+    "anchor": "fire",
+    "output": "A flame (alev) symbolizes a fire, representing warmth and energy.",
+    "elapsed": 0.477,
+    "mentions": true,
+    "length": 10
+  },
+  {
+    "word": "star",
+    "anchor": "star",
+    "output": "\"Star (yıldız) is a bright, luminous object in the sky, symbolizing hope, brightness, and endless possibilities.\"",
+    "elapsed": 0.471,
+    "mentions": true,
+    "length": 16
+  },
+  {
+    "word": "sky",
+    "anchor": "star",
+    "output": "A star in the sky represents the vastness and infinite nature of the universe.",
+    "elapsed": 0.319,
+    "mentions": true,
+    "length": 14
+  }
+]

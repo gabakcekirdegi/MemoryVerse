@@ -1,0 +1,32 @@
+BUILD SUCCESSFUL in 28s
+35 actionable tasks: 9 executed, 26 up-to-date
+events=1000000 hits=799954 miss=200046 elapsed_ms=1964
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+PASS Java / web parity 50000
+{ errors: 0, warnings: 0 }
+127.0.0.1 - - [16/Dec/2026 02:36:05] "POST /hint HTTP/1.1" 403 -
+127.0.0.1 - - [16/Dec/2026 02:36:05] "POST /hint HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 02:36:05] "POST /hint HTTP/1.1" 503 -
+PASS tutor and 18 GLBs + words
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+package: name='dev.gabak.memory' versionCode='10' versionName='1.0.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+sdkVersion:'35'
+uses-permission: name='dev.gabak.memory.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+launchable-activity: name='dev.gabak.memory.app.LaunchActivity'  label='' icon=''
+native-code: 'arm64-v8a'
+df42657d1d3d9f24127c45722a276529045f341e4f87d8019124f30b61717385  ../MemoryVerse-1.0.apk

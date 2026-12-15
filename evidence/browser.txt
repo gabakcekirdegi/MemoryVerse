@@ -1,0 +1,5 @@
+[]
+Yardımsız ilk tur 15 / 17
+Yardımsız ilk tur 15 / 17
+Yardımsız ilk tur 14 / 16
+PASS mobile width, persistence, 60 room changes, blind, early, assisted, corrupt data, focus
