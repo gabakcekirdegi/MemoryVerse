@@ -1,5 +1,21 @@
 # MemoryVerse 1.0 — English vocabulary through places
 
+**PICO Android · 1.0 RC1**  |  [Download the compressed test APK](https://raw.githubusercontent.com/gabakcekirdegi/MemoryVerse/main/MemoryVerse-1.0.apk.xz)  |  [Licensing](LICENSE.md)  |  [AI workflow](AI-WORKFLOW.md)  |  [Test results](evidence/results.txt)
+
+## Install the Android test candidate
+
+Extract `MemoryVerse-1.0.apk.xz` once with 7-Zip or run the following Python 3 command in the download directory. It verifies the extracted APK before saving. The app requires an ARM64 PICO runtime with Android API 35. Official PICO runtime testing is pending.
+
+```shell
+python -c "import hashlib,lzma,pathlib; p=pathlib.Path('MemoryVerse-1.0.apk.xz'); b=lzma.decompress(p.read_bytes()); hashlib.sha256(b).hexdigest()=='df42657d1d3d9f24127c45722a276529045f341e4f87d8019124f30b61717385' or exit('Incorrect APK digest'); p.with_suffix('').write_bytes(b)"
+```
+
+With one authorized target connected, run `adb install -r MemoryVerse-1.0.apk`. See the checks below.
+
+## Browser companion
+
+![MemoryVerse Study room in the WebGL companion](room0.png)
+
 Open index.html in a WebGL 2 browser. No build, credentials or network required for the base exercise. Choose Study, Kitchen or Camp. Each room has six anchors. Select an object to see associated English words and Turkish meanings. Start a round. Locate the object for each English cue, then choose the Turkish meaning. A miss at either stage returns the item to the end of the queue. A correct retry completes the item without erasing the first error. Switching rooms or exiting discards the unfinished queue but keeps graded answers. TR/EN changes instructions, not the learning direction.
 
 ## Try the memory challenge
